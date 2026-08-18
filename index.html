@@ -30,6 +30,31 @@
         font-family: Outfit, system-ui, sans-serif;
       }
 
+      nav {
+        position: fixed;
+        z-index: 2;
+        top: 1.5rem;
+        display: flex;
+        gap: .25rem;
+        padding: .35rem;
+        border: 1px solid rgba(255,255,255,.18);
+        border-radius: 999px;
+        background: rgba(20, 16, 39, .55);
+        backdrop-filter: blur(16px);
+      }
+
+      nav a {
+        padding: .5rem .9rem;
+        border-radius: 999px;
+        color: #ded8ef;
+        font-size: .9rem;
+        font-weight: 600;
+        text-decoration: none;
+        transition: background .2s, color .2s;
+      }
+
+      nav a:hover, nav a[aria-current="page"] { background: rgba(255,255,255,.16); color: white; }
+
       .orb {
         position: fixed;
         width: 32rem;
@@ -112,6 +137,11 @@
   <body>
     <div class="orb" aria-hidden="true"></div>
     <div class="orb" aria-hidden="true"></div>
+    <nav aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
     <main>
       <p class="eyebrow">A small beginning</p>
       <h1><span class="gradient-text">Hello,</span><span class="world">World!</span></h1>
